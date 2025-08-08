@@ -1,0 +1,5 @@
+build/
+hello/hello
+hello_uct/hello_uct
+*.d
+.gdb_history
